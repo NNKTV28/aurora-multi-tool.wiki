@@ -103,12 +103,6 @@ A: Yes, through the Settings Manager using the built-in scheduler.
 ```bash
 # Basic commands
 python multi_tool.py             # Start the tool
-python multi_tool.py --config    # Open settings
-python multi_tool.py --help      # Show help
-
-# Advanced usage
-python multi_tool.py --backup all    # Backup all browsers
-python multi_tool.py --clean chrome  # Clean Chrome cache
 ```
 
 ## 🤝 Contributing
